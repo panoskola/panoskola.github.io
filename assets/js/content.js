@@ -12,7 +12,7 @@ window.SITE = {
       'stat.tz': 'Time zones', 'stat.apple': 'Years Apple-certified repair',
       'about.label': 'About', 'about.title': 'Profile',
       'about.p1': 'I work in IT support and administration in Athens, with over nine years in the field. At Blueground I started on the service desk and became IT Administrator. Users in 22 countries and six time zones reached IT through Jira Service Management, and I handled their accounts, access and devices in Google Workspace, JumpCloud, SentinelOne and Trend Micro Apex One.',
-      'about.p2': 'At Dialectica I administered Microsoft 365, Google Workspace and NinjaRMM. In 2025 I spent a year outside IT as an automation engineer on hotel installations, and I’m now back in IT. Outside work I run a Windows Server 2022 and Active Directory lab on Hyper-V, and a self-hosted analytics server on Oracle Cloud (Linux, Docker). I write up every build and every fix as a runbook, and I’m studying for CompTIA Network+.',
+      'about.p2': 'At Dialectica I administered Microsoft 365, Google Workspace and NinjaRMM. In 2025 I spent a year outside IT as an automation engineer on hotel installations, and since November 2026 I’ve been back in IT, in IT Support at Aambience Services. Outside work I run a Windows Server 2022 and Active Directory lab on Hyper-V, and a self-hosted analytics server on Oracle Cloud (Linux, Docker). I write up every build and every fix as a runbook, and I’m studying for CompTIA Network+.',
       'about.f1t': 'Support', 'about.f1': 'Tickets triaged against SLAs, every fix written down.',
       'about.f2t': 'Access', 'about.f2': 'Onboarding, offboarding, MFA and role-based access across Google Workspace, Slack and Jira.',
       'about.f3t': 'Lab', 'about.f3': 'I break things on purpose and write down what happened.',
@@ -66,7 +66,7 @@ window.SITE = {
       'stat.tz': 'Ζώνες ώρας', 'stat.apple': 'Χρόνια πιστοποιημένων επισκευών Apple',
       'about.label': 'Σχετικά', 'about.title': 'Προφίλ',
       'about.p1': 'Δουλεύω σε υποστήριξη και διαχείριση IT στην Αθήνα, με πάνω από εννέα χρόνια στον χώρο. Στη Blueground ξεκίνησα από το service desk και έγινα IT Administrator. Χρήστες σε 22 χώρες και έξι ζώνες ώρας απευθύνονταν στο IT μέσω Jira Service Management, και εγώ χειριζόμουν τους λογαριασμούς, την πρόσβαση και τις συσκευές τους σε Google Workspace, JumpCloud, SentinelOne και Trend Micro Apex One.',
-      'about.p2': 'Στη Dialectica διαχειρίστηκα Microsoft 365, Google Workspace και NinjaRMM. Το 2025 πέρασα έναν χρόνο εκτός IT ως automation engineer σε εγκαταστάσεις ξενοδοχείων και τώρα επέστρεψα στο IT. Εκτός δουλειάς τρέχω ένα lab με Windows Server 2022 και Active Directory σε Hyper-V και έναν self-hosted server για analytics στο Oracle Cloud (Linux, Docker). Γράφω κάθε στήσιμο και κάθε διόρθωση ως runbook και προετοιμάζομαι για το CompTIA Network+.',
+      'about.p2': 'Στη Dialectica διαχειρίστηκα Microsoft 365, Google Workspace και NinjaRMM. Το 2025 πέρασα έναν χρόνο εκτός IT ως automation engineer σε εγκαταστάσεις ξενοδοχείων και από τον Νοέμβριο του 2026 επέστρεψα στο IT, στο IT Support της Aambience Services. Εκτός δουλειάς τρέχω ένα lab με Windows Server 2022 και Active Directory σε Hyper-V και έναν self-hosted server για analytics στο Oracle Cloud (Linux, Docker). Γράφω κάθε στήσιμο και κάθε διόρθωση ως runbook και προετοιμάζομαι για το CompTIA Network+.',
       'about.f1t': 'Υποστήριξη', 'about.f1': 'Tickets με προτεραιότητα βάσει SLA, κάθε λύση καταγεγραμμένη.',
       'about.f2t': 'Πρόσβαση', 'about.f2': 'Onboarding, offboarding, MFA και πρόσβαση βάσει ρόλων σε Google Workspace, Slack και Jira.',
       'about.f3t': 'Lab', 'about.f3': 'Χαλάω πράγματα σκόπιμα και γράφω τι έγινε.',
@@ -144,6 +144,21 @@ window.SITE = {
   },
 
   experience: [
+    {
+      title: { en: 'IT Support', el: 'IT Support' },
+      org: 'Aambience Services', place: { en: 'Athens', el: 'Αθήνα' },
+      period: { en: 'Nov 2026 — Present', el: 'Νοέ 2026 — Σήμερα' },
+      scope: { en: 'IT support for an IT and business process outsourcing company.',
+               el: 'Υποστήριξη IT σε εταιρεία IT και business process outsourcing.' },
+      groups: [{ bullets: [
+        { en: 'Work the IT ticket queue and escalate issues to the administrators with clear notes.',
+          el: 'Διαχειρίζομαι τα tickets του IT και κλιμακώνω θέματα στους διαχειριστές με σαφείς σημειώσεις.' },
+        { en: 'Set up new PCs and laptops and join them to the Active Directory domain.',
+          el: 'Στήνω νέους υπολογιστές και laptops και τους εντάσσω στο domain του Active Directory.' },
+        { en: 'Support users with their accounts, devices and day-to-day IT issues.',
+          el: 'Υποστηρίζω τους χρήστες με λογαριασμούς, συσκευές και καθημερινά θέματα IT.' }
+      ] }]
+    },
     {
       title: { en: 'Automation Engineer', el: 'Μηχανικός Αυτοματισμών' },
       org: 'Velcotech G.P.', place: { en: 'Athens', el: 'Αθήνα' },
